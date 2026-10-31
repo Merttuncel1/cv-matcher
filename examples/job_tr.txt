@@ -1,0 +1,14 @@
+Yapay Zeka Stajyeri (kurgusal örnek ilan)
+
+Aranan nitelikler:
+- Bilgisayar, yapay zeka veya ilgili bölümlerde öğrenci
+- İyi düzeyde Python bilgisi
+- SQL ve veri tabanı temel bilgisi
+- Git kullanımı
+- Makine öğrenmesi temelleri
+- Takım çalışması ve iletişim becerisi
+
+Tercihen:
+- Docker
+- LLM ya da REST API deneyimi
+- TensorFlow veya PyTorch

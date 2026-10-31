@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+.env
+# your real CV and postings stay on your machine
+my_cv.txt
+my_cv.*.txt

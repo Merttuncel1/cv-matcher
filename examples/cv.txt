@@ -1,0 +1,9 @@
+Sample Student (fictional example CV)
+
+Education: BSc Artificial Intelligence Engineering, second year.
+
+Skills: Python, Java basics, Git and GitHub, English (B2), some SQL.
+Projects:
+- Built a small Python script that organizes files into folders and can undo its changes.
+- University Java assignment: a console-based library system.
+Interests: automation, prompt engineering, machine learning.

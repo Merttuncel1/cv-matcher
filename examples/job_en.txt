@@ -1,0 +1,14 @@
+AI Engineering Intern (fictional example posting)
+
+Requirements:
+- Currently studying computer science, AI or a related field
+- Solid Python skills
+- Basic knowledge of SQL and databases
+- Experience with Git
+- Understanding of machine learning fundamentals
+- Good communication and teamwork
+
+Nice to have:
+- Docker
+- Experience with LLMs or REST APIs
+- TensorFlow or PyTorch
